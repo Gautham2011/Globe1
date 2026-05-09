@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Earth | Holographic Wonders & Borders</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Import map strictly for three.js -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- HUD Overlay -->
+    <div id="hud">
+      <div class="hud-top-left">
+        <h1>PROJECT <span class="cyan">EARTH</span></h1>
+        <p>SEVEN WONDERS & INTERACTIVE BORDERS</p>
+      </div>
+      <div class="hud-bottom-right">
+        <p>STATUS: <span class="cyan">ONLINE</span></p>
+        <p>INTERACTION: MOUSE TO ROTATE / CLICK COUNTRY</p>
+      </div>
+    </div>
+    
+    <!-- Country Info Card (Hidden by default) -->
+    <div id="info-card" class="hidden">
+      <h2 id="info-country">Country Name</h2>
+      <p>CAPITAL: <span id="info-capital" class="cyan">Capital City</span></p>
+      <p>AREA / POP: <span id="info-area" class="cyan">0</span></p>
+    </div>
+    
+    <!-- 3D Containers -->
+    <div id="app"></div>
+    <div id="css2d-container"></div>
+    
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

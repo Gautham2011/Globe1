@@ -1,0 +1,144 @@
+:root {
+  --cyan: #00f3ff;
+  --bg: #050a15;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--bg);
+  font-family: 'Orbitron', sans-serif;
+  color: #fff;
+  user-select: none;
+}
+
+#app, #css2d-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+#css2d-container {
+  pointer-events: none; /* Let clicks pass through to OrbitControls and raycaster */
+}
+
+/* HUD Styling */
+#hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+  background: radial-gradient(circle at center, transparent 70%, rgba(0, 243, 255, 0.05) 100%);
+}
+
+.hud-top-left {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  border-left: 3px solid var(--cyan);
+  padding-left: 1rem;
+}
+
+.hud-top-left h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.hud-top-left p {
+  margin: 5px 0 0 0;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+  letter-spacing: 1px;
+}
+
+.hud-bottom-right {
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  text-align: right;
+  border-right: 3px solid var(--cyan);
+  padding-right: 1rem;
+}
+
+.hud-bottom-right p {
+  margin: 5px 0;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.cyan {
+  color: var(--cyan);
+  text-shadow: 0 0 8px var(--cyan);
+}
+
+/* Interactive Country Info Card */
+#info-card {
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+  background: rgba(0, 15, 30, 0.85);
+  border: 1px solid var(--cyan);
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.4), inset 0 0 10px rgba(0, 243, 255, 0.2);
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+  backdrop-filter: blur(5px);
+  z-index: 20;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: auto;
+  min-width: 250px;
+}
+
+#info-card.hidden {
+  opacity: 0;
+  transform: translateY(-50%) translateX(20px);
+  pointer-events: none;
+}
+
+#info-card h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(0, 243, 255, 0.3);
+  padding-bottom: 0.5rem;
+  letter-spacing: 2px;
+}
+
+#info-card p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+/* 3D Label Tags */
+.wonder-label {
+  background: rgba(0, 20, 40, 0.8);
+  border: 1px solid var(--cyan);
+  box-shadow: 0 0 10px rgba(0, 243, 255, 0.3), inset 0 0 10px rgba(0, 243, 255, 0.1);
+  color: var(--cyan);
+  padding: 5px 10px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  margin-top: -30px; /* Offset above the marker */
+  position: relative;
+}
+
+.wonder-label::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px 6px 0;
+  border-style: solid;
+  border-color: var(--cyan) transparent transparent transparent;
+}

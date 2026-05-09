@@ -1,0 +1,18 @@
+Realistic anti-gravity 3D Earth globe suspended in space.
+Earth is solid and realistic, NOT holographic.
+Slow smooth globe rotation.
+Accurate continents, countries, and borders.
+Country names and capital cities labeled.
+Oceans and seas labeled clearly.
+Dark futuristic sci-fi environment.
+Minimal clean HUD interface around globe.
+subtle glowing UI elements.
+Soft blue and cyan lighting accents.
+Only the Seven Wonders are holographic cyan 3D projections.
+The wonders are: Great Wall of China, Petra, Christ the Redeemer, Machu Picchu, Chichen Itza, Colosseum, Taj Mahal.
+Each wonder includes: Small floating holographic 3D model, Glowing location marker, Thin light beam projection, Small label tag.
+The label tag should be in the correct location on earth for the seven wonders.
+The whole canvas size should be big enough to fit everything.
+The user should have the ability to rotate the entire model on his own wish using the mouse.
+Host it locally and provide the link to view the 3d model.
+Add some white dots for stars in the background.
